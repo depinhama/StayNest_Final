@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8f1ee"/><stop offset="1" stop-color="#c8ded6"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#g)"/>
+<g fill="none" stroke="#719b8b" stroke-width="18" stroke-linejoin="round"><path d="M330 390 600 170 870 390"/><path d="M400 360v270h400V360"/><path d="M540 630V470h120v160"/><path d="M460 430h90v80h-90zM650 430h90v80h-90z"/></g>
+<text x="600" y="710" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#315e50">StayNest</text>
+<text x="600" y="755" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#52796b">Foto properti belum tersedia</text>
+</svg>
